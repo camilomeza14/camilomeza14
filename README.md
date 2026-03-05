@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Camilo Meza! 👋
 
-<!--
-**camilomeza14/camilomeza14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
+I'm a junior developer passionate about **Software Architecture** and **Computational Logic**. I'm currently training to build efficient, robust, and meaningful systems.
 
-Here are some ideas to get you started:
+- 🔭 **Current Project:** Mars Survival Simulator (Engineered the "Crisis & Event Module").
+- 🌱 **Learning:** Python, Git Workflows, and Algorithm Optimization.
+- 🎯 **Goal:** To write code that is as elegant as a Feynman equation and as impactful as a Jobs keynote.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Languages:** Python (Logic & Scripting)
+- **Tools:** Git, GitHub, VS Code
+- **Methodologies:** Agile/Scrum (Daily standups & Branching workflows)
+
+## 📫 Let's Connect!
+Linkedin: [www.linkedin.com/in/camilo-andrés-meza-vásquez-659811260] |   Email: [cmeza555@hotmail.com]
