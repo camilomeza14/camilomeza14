@@ -1,7 +1,7 @@
 # Hi, I'm Camilo Meza! 👋
 
 ## 👨‍💻 About Me
-I'm a junior developer passionate about **Software Architecture** and **Computational Logic**. I'm currently training to build efficient, robust, and meaningful systems.
+I'm a trainee developer passionate about **Software Architecture** and **Computational Logic**. I'm currently training to build efficient, robust, and meaningful systems.
 
 - 🔭 **Current Project:** Mars Survival Simulator (Engineered the "Crisis & Event Module").
 - 🌱 **Learning:** Python, Git Workflows, and Algorithm Optimization.
